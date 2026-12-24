@@ -20,3 +20,5 @@ Disallow: /SODA-ZERTIFIKAT/
 
 Sitemap: https://sophiadeutschakademie.github.io/sitemap.xml
 Sitemap: https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sitemap.xml
+Sitemap: https://sophiadeutschakademie.github.io/SODA-Goethe/sitemap.xml
+Sitemap: https://sophiadeutschakademie.github.io/SODA-TELC/sitemap.xml
