@@ -26,6 +26,7 @@ QUELLEN = ["SODA-Lehrwerk", "SODA-Goethe", "SODA-TELC"]        # sitemap.xml을 
 KEY = "24a40f91bc8fdc2f637bf34bb5012fe2"                          # IndexNow 열쇠. 같은 이름의 txt 파일이 이 저장소 맨 위에 있어야 합니다(공개해도 되는 값입니다)
 DIENST = "https://api.indexnow.org/indexnow"      # 한 곳에 알리면 IndexNow에 참여하는 검색엔진(빙, 네이버 등)이 주소를 함께 받습니다
 MAP = os.path.join(ROOT, "sitemap.xml")
+OFFEN = os.path.join(ROOT, "tools", "offen.txt")      # 검색엔진이 아직 받지 않은 주소. 다음 날 다시 알리고, 받으면 파일이 없어집니다
 ZEILE = re.compile(r"<url><loc>([^<]+)</loc><lastmod>([^<]+)</lastmod><priority>([^<]+)</priority></url>")
 
 
@@ -74,31 +75,46 @@ def sitemap(lokal=None):
     print("sitemap.xml: 주소 %d개" % len(aus))
 
 
+def sende(urls):
+    """주소 묶음 하나를 보냅니다. (받았는지, 결과 글자)"""
+    body = json.dumps({"host": HOST, "key": KEY, "keyLocation": SITE + KEY + ".txt", "urlList": urls}).encode()
+    erg = ""
+    for i in range(8):
+        req = urllib.request.Request(DIENST, data=body, headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "SODA-Sitemap/1.0 (+%s)" % SITE})
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return True, "받음 (%d)" % r.status
+        except urllib.error.HTTPError as e:
+            erg = "거절 (%d) %s" % (e.code, e.read()[:200].decode("utf-8", "replace"))
+            if e.code not in (403, 429) and e.code < 500:       # 403은 사이트 확인이 아직 안 끝났을 때, 429는 너무 자주 보냈을 때 나옵니다
+                break
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            erg = "연결 안 됨: %s" % e
+        print("  %s → 잠시 뒤 다시 보냅니다" % erg)
+        time.sleep(60)
+    return False, erg
+
+
 def melden(alle=False):
     neu = {u: d for u, d, _ in ZEILE.findall(open(MAP, encoding="utf-8").read())}
     alt = {} if alle else {u: d for u, d, _ in ZEILE.findall(git("show", "HEAD:sitemap.xml"))}
     urls = [u for u, d in neu.items() if alt.get(u) != d] + [u for u in alt if u not in neu]
-    text = "새로 생기거나 바뀐 주소 %d개 (전체 %d개)" % (len(urls), len(neu))
+    if os.path.exists(OFFEN):
+        urls += [u for u in open(OFFEN, encoding="utf-8").read().split() if u not in set(urls)]
+    text = "알릴 주소 %d개 (전체 %d개)" % (len(urls), len(neu))
     print(text)
-    zeilen = ["### 검색엔진 알림", "", text]
-    if urls:
-        for i in range(20):                             # 열쇠 파일이 올라가 있어야 받아 줍니다(처음 한 번은 Pages 배포를 기다립니다)
-            if (hole(SITE + KEY + ".txt", 1) or "").strip() == KEY:
-                break
-            time.sleep(30)
-        for i in range(0, len(urls), 9000):
-            teil = urls[i:i + 9000]
-            body = json.dumps({"host": HOST, "key": KEY, "keyLocation": SITE + KEY + ".txt", "urlList": teil}).encode()
-            req = urllib.request.Request(DIENST, data=body, headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": "SODA-Sitemap/1.0 (+%s)" % SITE})
-            try:
-                with urllib.request.urlopen(req, timeout=60) as r:
-                    erg = "받음 (%d)" % r.status
-            except urllib.error.HTTPError as e:
-                erg = "거절 (%d) %s" % (e.code, e.read()[:200].decode("utf-8", "replace"))
-            except (urllib.error.URLError, TimeoutError, OSError) as e:
-                erg = "연결 안 됨: %s" % e
-            print("IndexNow: %d개 → %s" % (len(teil), erg))
-            zeilen.append("- IndexNow: %d개 → %s" % (len(teil), erg))
+    zeilen, offen = ["### 검색엔진 알림", "", text], []
+    for i in range(0, len(urls), 9000):
+        ok, erg = sende(urls[i:i + 9000])
+        if not ok:
+            offen += urls[i:i + 9000]
+            erg += " · 다음 실행 때 다시 알립니다"
+        print("IndexNow: %d개 → %s" % (len(urls[i:i + 9000]), erg))
+        zeilen.append("- IndexNow: %d개 → %s" % (len(urls[i:i + 9000]), erg))
+    if offen:
+        open(OFFEN, "w", encoding="utf-8").write("\n".join(offen) + "\n")
+    elif os.path.exists(OFFEN):
+        os.remove(OFFEN)
     if os.environ.get("GITHUB_STEP_SUMMARY"):
         open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write("\n".join(zeilen) + "\n")
 

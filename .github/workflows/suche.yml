@@ -33,8 +33,9 @@ jobs:
         run: python3 tools/suche.py melden $ALLE
       - name: 사이트맵 올리기
         run: |
-          if git diff --quiet -- sitemap.xml; then echo '바뀐 것 없음'; exit 0; fi
+          git add -A sitemap.xml tools
+          if git diff --cached --quiet; then echo '바뀐 것 없음'; exit 0; fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git commit -q -m '사이트맵 갱신' -- sitemap.xml
+          git commit -q -m '사이트맵 갱신'
           git pull -q --rebase && git push -q
