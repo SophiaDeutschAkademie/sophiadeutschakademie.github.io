@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sophiadeutschakademie.github.io/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/grammatik/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/pdf/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/formentrainer/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -13,7 +13,7 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sprechtraining/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/diktattraining/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nuancentraining/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/vokalab/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/vokalab/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/praepositionen/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/praefixe/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/verben-mit-praepositionen/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -25,200 +25,247 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/testdaf/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/dtz/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/pruefungen-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-5.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-5.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-6.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-7.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-8.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-5.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-1.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-2.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-3.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-4.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-5.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-6.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-7.html</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/3/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/4/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/station-1/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/5/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/6/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/7/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/8/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/station-2/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/stufentest/</loc><lastmod>2026-12-06</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/7/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/8/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/7/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/8/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/7/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/8/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/3/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/4/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/wiederholung-1/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/5/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/6/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/7/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/8/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/wiederholung-2/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
-  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/stufentest/</loc><lastmod>2026-12-24</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/allgemein-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/grammatik-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/hoeren-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lernplanung-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/lesen-6.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/pruefungen-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/schreiben-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-6.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-7.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sonder-8.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/sprechen-6.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-1.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-2.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-3.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-4.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-6.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-7.html</loc><lastmod>2026-12-26</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/lernmethoden/a/wortschatz-8.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a1-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/a2-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/station-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/station-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/jugend/b1-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a1-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/a2-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/basis/b1-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/b2-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/studium/c1-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-1/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/3/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/4/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/wiederholung-1/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/5/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/6/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/7/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/8/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/wiederholung-2/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/beruf/b2-2/stufentest/</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/alltag-hobby.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/arbeit-schule.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/arzt-gesundheit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -252,13 +299,17 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-befinden.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-beruhigen-troesten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-bestellen-zahlen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-danken-entschuldigen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-gespraechssteuerung.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-grad-einschraenkung.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-grund-folge.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-ja-sagen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-kontakt-aufnehmen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-modalpartikeln.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-nein-sagen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-reagieren.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-unterwegs.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-verabreden-telefonieren.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-verabschieden.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-vergleich.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/ausdruecke/kurz-zeit-haeufigkeit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -742,6 +793,7 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/anfang.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/anfangen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/angst.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/antworten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/arbeit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/arbeiten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/arm.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -762,9 +814,11 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/ergebnis.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/erlauben.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/essen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/fallen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/falsch.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/fehler.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/fest.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/fleissig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/fragen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/freude.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/freund.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -793,10 +847,12 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kalt.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kaufen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kenntnisse.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kind.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/klar.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kleidung.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/klein.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/klug.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kochen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/komisch.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/kontrollieren.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/krank.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -804,8 +860,10 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/lachen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/langsam.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/langweilig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/laut.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/lernen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/machen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/mahlzeit.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/meinung.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/menge.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/mensch.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -826,6 +884,7 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/richtig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/ruhig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sagen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sauber.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/schlafen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/schlecht.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/schmerz.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -835,7 +894,9 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/schwierig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sehen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sicher.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sparen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/sprechen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/stadt.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/stark.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/steigen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/streiten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -844,6 +905,7 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/teil.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/traurig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/treffen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/unfall.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/unterschied.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verben-aendern-veraendern.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verben-alltag-gehoben.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -884,12 +946,16 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verben-zunehmen-abnehmen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verben-zurueckkommen-wiederkommen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verbieten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/vergessen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verschieden.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/verstehen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/versuchen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/voll.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/vorteil.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/warm.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/warten.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/weg.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/wetter.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/wichtig.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/wohnen.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Lehrwerk/nachschlagen/unterschiede/wuetend.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -1189,6 +1255,16 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%208%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%209%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2010%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2011%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2012%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2013%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2014%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2015%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2016%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2017%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2018%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2019%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%2020%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%201%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%202%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b1/Goethe%20B1%20Modelltest%203%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -1204,6 +1280,11 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%205%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%206%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%207%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%208%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%209%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%2010%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%2011%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-Goethe/goethe-b2/Goethe%20B2%20Modelltest%2012%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-a2/</loc><lastmod>2026-12-25</lastmod><priority>0.9</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-a2/schreiben-guide.html</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
@@ -1231,6 +1312,11 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%205%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%206%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%207%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%208%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%209%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%2010%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%2011%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%2012%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%201%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%202%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-b2/telc%20B2%20Modelltest%203%20%EC%9E%91%EB%AC%B8%20%EC%97%B0%EC%8A%B5.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
@@ -1247,4 +1333,16 @@
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%206%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%207%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
   <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%208%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%209%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2010%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2011%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2012%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2013%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2014%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2015%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2016%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2017%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2018%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2019%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+  <url><loc>https://sophiadeutschakademie.github.io/SODA-TELC/telc-c1-hs/telc%20C1%20HS%20Modelltest%2020%20%ED%95%B4%EC%84%A4.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 </urlset>
