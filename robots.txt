@@ -8,15 +8,11 @@ Allow: /
 Disallow: /SODA-LERNPORTAL/
 Disallow: /HA-REPORT/
 
-# SODA-Lehrwerk로 합친 옛 저장소(같은 내용이 두 번 검색되지 않게)
-Disallow: /SODA-Lehrwerk-Grammatik/
-Disallow: /SODA-Lehrwerk-Lesetraining/
-Disallow: /SODA-Lehrwerk-Hoertraining/
+# SODA-Lehrwerk로 합쳤지만 옛 화면이 아직 열리는 저장소(같은 내용이 두 번 검색되지 않게)
 Disallow: /SODA-SPRECHTRAINING/
-Disallow: /SODA-VP/
-Disallow: /SODA-NVV/
-Disallow: /SODA-PRP/
-Disallow: /SODA-ZERTIFIKAT/
+
+# 지워진 옛 저장소(SODA-VP, SODA-PRP, SODA-Lehrwerk-Grammatik 등)는 막지 않습니다.
+# 검색엔진이 옛 주소를 열어 봐야 새 주소로 따라갑니다(tools/umzug.py).
 
 Sitemap: https://sophiadeutschakademie.github.io/sitemap.xml
 Sitemap: https://sophiadeutschakademie.github.io/SODA-Lehrwerk/sitemap.xml
