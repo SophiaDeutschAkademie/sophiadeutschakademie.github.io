@@ -10,6 +10,7 @@ GitHub 작업(.github/workflows/suche.yml)이 날마다 두 명령을 차례로 
 구글은 IndexNow를 받지 않습니다. 구글은 서치 콘솔에 제출한 sitemap.xml을 스스로 읽습니다.
 """
 import datetime
+import email.utils
 import json
 import os
 import re
@@ -23,6 +24,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 HOST = "sophiadeutschakademie.github.io"
 SITE = "https://%s/" % HOST
 QUELLEN = ["SODA-Lehrwerk", "SODA-Goethe", "SODA-TELC"]        # sitemap.xml을 읽을 저장소. 새 저장소를 만들면 여기에 적습니다
+EINZELN = [("test/", "0.8")]                                      # sitemap.xml이 없는 저장소의 페이지: (주소, 중요도). 독일어 레벨 테스트
 KEY = "24a40f91bc8fdc2f637bf34bb5012fe2"                          # IndexNow 열쇠. 같은 이름의 txt 파일이 이 저장소 맨 위에 있어야 합니다(공개해도 되는 값입니다)
 DIENST = "https://api.indexnow.org/indexnow"      # 한 곳에 알리면 IndexNow에 참여하는 검색엔진(빙, 네이버 등)이 주소를 함께 받습니다
 MAP = os.path.join(ROOT, "sitemap.xml")
@@ -40,6 +42,17 @@ def hole(url, tries=3):
             print("  읽지 못함 (%d번째): %s · %s" % (i + 1, url, e))
             time.sleep(5 * (i + 1))
     return None
+
+
+def stand(url):
+    """페이지가 마지막으로 올라간 날(서버가 알려 주는 Last-Modified). 못 읽으면 None"""
+    try:
+        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "SODA-Sitemap/1.0 (+%s)" % SITE})
+        with urllib.request.urlopen(req, timeout=40) as r:
+            return email.utils.parsedate_to_datetime(r.headers["Last-Modified"]).date().isoformat()
+    except (urllib.error.URLError, TimeoutError, OSError, TypeError, ValueError) as e:
+        print("  읽지 못함: %s · %s" % (url, e))
+        return None
 
 
 def git(*args):
@@ -65,6 +78,12 @@ def sitemap(lokal=None):
             neu = vorher
         print("%s: %d개" % (q, len(neu)))
         urls += neu
+    for pfad, wichtig in EINZELN:
+        vorher = dict((u, d) for u, d, _ in alt).get(SITE + pfad)
+        tag = vorher if lokal else stand(SITE + pfad) or vorher
+        print("%s: %s" % (pfad, tag or "아직 넣지 않음(페이지를 읽지 못함)"))
+        if tag:
+            urls.append((SITE + pfad, tag, wichtig))
     gesehen, aus = set(), []
     for z in urls:
         if z[0] not in gesehen:
